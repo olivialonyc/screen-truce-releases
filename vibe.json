@@ -1,0 +1,25 @@
+{
+  "name": "Screen Truce",
+  "slug": "screen-truce",
+  "packageName": "com.tinkercraft.screentruce",
+  "version": "1.0.0",
+  "category": "lifestyle",
+  "price": "0.99",
+  "icon": "\ud83e\udd1d",
+  "iconImage": "icon.png",
+  "description": "Screen time negotiated instead of imposed. Kids propose a weekly plan, parents counter, and families track earned minutes and everyone's screen time together. Full standalone native Android app.",
+  "distribution": "private_release_gated",
+  "releaseTag": "v1.0.0",
+  "binaryName": "screen-truce.apk",
+  "ownerEmailSha256": "d260a27a61f2ae583b08298bd26d154d4514209e78585a48dd5b1eff8a7c5eee",
+  "networkAllow": [
+    "https://tinkercraft.xyz"
+  ],
+  "screenshots": [
+    "screenshots/1.png",
+    "screenshots/2.png",
+    "screenshots/3.png",
+    "screenshots/4.png",
+    "screenshots/5.png"
+  ]
+}
